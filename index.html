@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Marianne ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+background:linear-gradient(180deg,#2b0000,#6e001f,#240000);
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+position:relative;
+}
+
+.container{
+width:90%;
+max-width:420px;
+text-align:center;
+z-index:10;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(12px);
+padding:30px;
+border-radius:25px;
+box-shadow:0 0 25px rgba(255,255,255,0.1);
+}
+
+h1{
+margin-bottom:15px;
+}
+
+input{
+width:100%;
+padding:14px;
+border:none;
+border-radius:12px;
+margin-top:15px;
+text-align:center;
+font-size:18px;
+outline:none;
+}
+
+button{
+margin-top:15px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#8b0015;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.hidden{
+display:none;
+}
+
+.heart{
+font-size:120px;
+cursor:pointer;
+animation:pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(1);
+}
+
+50%{
+transform:scale(1.1);
+}
+
+100%{
+transform:scale(1);
+}
+
+}
+
+.letter{
+height:75vh;
+overflow-y:auto;
+text-align:left;
+padding:25px;
+background:white;
+color:#333;
+border-radius:20px;
+line-height:1.8;
+}
+
+.letter h2{
+color:#8b0015;
+text-align:center;
+margin-bottom:20px;
+}
+
+.sparkle{
+position:absolute;
+width:5px;
+height:5px;
+background:white;
+border-radius:50%;
+opacity:.7;
+animation:float linear infinite;
+}
+
+@keyframes float{
+
+from{
+transform:translateY(100vh);
+opacity:0;
+}
+
+to{
+transform:translateY(-100px);
+opacity:1;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="card" id="login">
+
+<h1>❤️ Para Marianne ❤️</h1>
+
+<p>
+Hay algo para ti...
+</p>
+
+<input
+id="password"
+type="text"
+placeholder="Introduce la fecha"
+/>
+
+<button onclick="checkDate()">
+Abrir ❤️
+</button>
+
+<p
+id="error"
+style="margin-top:15px;color:#ffd7d7;">
+</p>
+
+</div>
+
+<div id="heartScreen" class="hidden">
+
+<div
+class="heart"
+onclick="openLetter()">
+❤️
+</div>
+
+<h2>Toca el corazón</h2>
+
+</div>
+
+<div id="letterScreen" class="hidden">
+
+<div class="letter">
+
+<h2>Feliz Cumpleaños Marianne 💜🖤</h2>
+
+<p><strong>Querida Marianne:</strong></p>
+
+<br>
+
+<p>
+Feliz cumpleaños, mi amor.
+</p>
+
+<p>
+Hoy quiero aprovechar este día para recordarte algo que probablemente ya sabes, pero que nunca me voy a cansar de decirte: te amo muchísimo.
+</p>
+
+<p>
+A veces me pongo a pensar en todo lo que hemos vivido juntos y me doy cuenta de que hemos pasado por muchas cosas. Algunas fueron fáciles, otras bastante complicadas, pero siempre encontramos la forma de seguir adelante.
+</p>
+
+<p>
+Cada dificultad que superamos me hizo valorar más nuestra relación. Porque estar contigo no significa que todo sea perfecto, significa que incluso cuando las cosas se ponen difíciles, seguimos aquí.
+</p>
+
+<p>
+Y eso es algo que admiro muchísimo de nosotros.
+</p>
+
+<p>
+También tengo que decir algo importante...
+</p>
+
+<p>
+<strong>Eres bien enojona. 😂</strong>
+</p>
+
+<p>
+De verdad, a veces te enojas tan rápido que parece un talento especial. Y luego dices que no estás enojada cuando claramente sí.
+</p>
+
+<p>
+Pero incluso cuando te enojas, haces caras o me regañas, sigues siendo la persona que más amo.
+</p>
+
+<p>
+Me encanta tu personalidad, tus ocurrencias, tu forma de ver las cosas, tu gusto por los pollos y Sherk, y todas esas pequeñas cosas que te hacen única.
+</p>
+
+<p>
+Gracias por cada momento compartido, por cada risa, por cada conversación y por cada recuerdo que hemos construido juntos.
+</p>
+
+<p>
+Espero que este cumpleaños sea increíble, que te la pases muy feliz y que puedas cumplir muchos de tus sueños.
+</p>
+
+<p>
+Pero también espero algo más...
+</p>
+
+<p>
+Espero poder seguir celebrando muchísimos cumpleaños contigo.
+</p>
+
+<p>
+Quiero seguir creando recuerdos, seguir compartiendo momentos contigo, seguir acompañándote y seguir viendo esa sonrisa que tanto me gusta.
+</p>
+
+<p>
+Gracias por existir y por formar parte de mi vida.
+</p>
+
+<p>
+<strong>Te amo muchísimo, Marianne.</strong>
+</p>
+
+<br><br>
+
+<p style="text-align:center;font-weight:bold;color:#8b0015;">
+Con todo mi amor,<br>
+Román ❤️
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+function checkDate(){
+
+const value =
+document.getElementById("password").value.trim();
+
+if(value==="06/11"){
+
+document.getElementById("login")
+.classList.add("hidden");
+
+document.getElementById("heartScreen")
+.classList.remove("hidden");
+
+}else{
+
+document.getElementById("error")
+.innerText="Ups... intenta otra vez ❤️";
+
+}
+
+}
+
+function openLetter(){
+
+document.getElementById("heartScreen")
+.classList.add("hidden");
+
+document.getElementById("letterScreen")
+.classList.remove("hidden");
+
+}
+
+for(let i=0;i<50;i++){
+
+let sparkle=document.createElement("div");
+
+sparkle.classList.add("sparkle");
+
+sparkle.style.left=Math.random()*100+"vw";
+
+sparkle.style.animationDuration=
+(Math.random()*8+4)+"s";
+
+sparkle.style.animationDelay=
+Math.random()*5+"s";
+
+document.body.appendChild(sparkle);
+
+}
+
+</script>
+
+</body>
+</html>
